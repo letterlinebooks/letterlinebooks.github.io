@@ -270,6 +270,8 @@ footer .seal{width:28px;height:28px;font-size:13px;}
 .kids-teaser .kids-go{display:inline-block;margin-left:6px;font-weight:700;text-decoration:underline;}
 .kids-teaser:hover{background:#0f1838;}
 </style>
+<link rel="stylesheet" href="/products/catalog.css">
+<link rel="alternate" type="application/json" href="/products.json" title="Letterline Books catalog (JSON)">
 </head>
 <body>
 <header class="site">
@@ -278,6 +280,7 @@ footer .seal{width:28px;height:28px;font-size:13px;}
     <a href="/">Home</a>
     <a href="#books">Books</a>
     <a href="#coloring">Free Coloring</a>
+    <a href="/products/">Catalog</a>
     <a href="#review">Reviews</a>
   </nav>
 </header>
@@ -300,7 +303,9 @@ footer .seal{width:28px;height:28px;font-size:13px;}
       <div class="book-info">
         <span class="label">Book 1 &middot; Ages 3&ndash;5</span>
         <p><strong>A Christmas Picture Book</strong> &mdash; a 32-page, full-color read-aloud adventure about courage, cleverness, and kindness.</p>
+        <p class="book-price">$12.99 on Amazon</p>
         <a class="btn-buy" href="https://www.amazon.com/dp/B0HS2P5WS5" target="_blank" rel="noopener">Buy on Amazon</a>
+        <div class="book-links"><a class="facts" href="/products/gingerbread-mans-christmas-run-picture-book/">Facts &amp; sample pages</a></div>
       </div>
     </div>
     <div class="book-card">
@@ -308,7 +313,9 @@ footer .seal{width:28px;height:28px;font-size:13px;}
       <div class="book-info">
         <span class="label">Book 2 &middot; Ages 6&ndash;10</span>
         <p><strong>A Christmas Activity Book</strong> &mdash; the story continues with mazes, word searches, riddles, hidden pictures, dot-to-dot, and coloring pages. Answer keys included.</p>
+        <p class="book-price">$9.99 on Amazon</p>
         <a class="btn-buy" href="https://www.amazon.com/dp/B0HS64QDLG" target="_blank" rel="noopener">Buy on Amazon</a>
+        <div class="book-links"><a class="facts" href="/products/gingerbread-mans-christmas-run-activity-book/">Facts &amp; sample pages</a></div>
       </div>
     </div>
   </div>
@@ -392,9 +399,9 @@ footer .seal{width:28px;height:28px;font-size:13px;}
 </section>
 
 <footer>
-  <div class="foot-brand"><img class="logo-sm" src="/logo.png" alt="" width="40" height="40"><span>&copy; <span id="year"></span> Letterline Books</span></div>
+  <div class="foot-brand"><img class="logo-sm" src="/logo.png" alt="" width="40" height="40"><span>© 2026 Letterline Books</span></div>
   <span><a href="/">Letterline Books home</a> &middot; <a href="#review">Leave a review</a></span>
 </footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
 </body>
 </html>

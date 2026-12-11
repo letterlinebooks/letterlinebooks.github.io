@@ -1,0 +1,773 @@
+{
+  "brand": "Letterline Books",
+  "publisher": "AVR LLC",
+  "site": "https://letterlinebooks.com/",
+  "currency": "USD",
+  "last_verified": "2026-12-10",
+  "copyright": "© 2026 Letterline Books",
+  "product_count": 23,
+  "shops": [
+    "https://www.etsy.com/shop/LetterlineBooks",
+    "https://www.amazon.com/stores/Letterline-Books/author/B0HLR53R6V"
+  ],
+  "products": [
+    {
+      "id": "october-word-search",
+      "slug": "october-word-search",
+      "title": "October Word Search: 50 Large-Print Fall & Halloween Puzzles (Letterline Seasonal Word Search)",
+      "name": "October Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9780998921464",
+      "isbn10": "0998921467",
+      "asin": "0998921467",
+      "page_count": 80,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 50,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-01",
+      "price": {
+        "amount": "6.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/0998921467",
+          "price": "6.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/october-word-search/",
+      "image": "https://letterlinebooks.com/covers/october.webp",
+      "sample_images": [],
+      "description": "Fifty large-print fall and Halloween word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "november-word-search",
+      "slug": "november-word-search",
+      "title": "November Word Search: 70 Large Print Fall & Thanksgiving Puzzles (Letterline Seasonal Word Search)",
+      "name": "November Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9780998921440",
+      "isbn10": "0998921440",
+      "asin": "0998921440",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-02",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/0998921440",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/november-word-search/",
+      "image": "https://letterlinebooks.com/covers/november.webp",
+      "sample_images": [],
+      "description": "Seventy large-print fall and Thanksgiving word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "december-word-search",
+      "slug": "december-word-search",
+      "title": "December Word Search: 70 Large Print Winter & Holiday Puzzles (Letterline Seasonal Word Search)",
+      "name": "December Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9780998921457",
+      "isbn10": "0998921459",
+      "asin": "0998921459",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-06",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/0998921459",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/december-word-search/",
+      "image": "https://letterlinebooks.com/covers/december.webp",
+      "sample_images": [],
+      "description": "Seventy large-print winter and holiday word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "hanukkah-word-search",
+      "slug": "hanukkah-word-search",
+      "title": "Hanukkah Word Search: 70 Large Print Hanukkah & Winter Puzzles (Letterline Seasonal Word Search)",
+      "name": "Hanukkah Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539906",
+      "asin": "B0HM4Z5N7X",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-06",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HM4Z5N7X",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/hanukkah-word-search/",
+      "image": "https://letterlinebooks.com/covers/hanukkah.webp",
+      "sample_images": [],
+      "description": "Seventy large-print Hanukkah and winter word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "january-word-search",
+      "slug": "january-word-search",
+      "title": "January Word Search: 70 Large Print Winter & New Year Puzzles (Letterline Seasonal Word Search)",
+      "name": "January Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539005",
+      "asin": "B0HN35K388",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-14",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HN35K388",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/january-word-search/",
+      "image": "https://m.media-amazon.com/images/I/61m521rVS+L._SL1293_.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print winter and New Year word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "february-word-search",
+      "slug": "february-word-search",
+      "title": "February Word Search: 70 Large Print Winter & Valentine’s Day Puzzles (Letterline Seasonal Word Search)",
+      "name": "February Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539036",
+      "asin": "B0HPYSDM72",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-31",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HPYSDM72",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/february-word-search/",
+      "image": "https://letterlinebooks.com/covers/february.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print winter and Valentine's Day word search puzzles with 21 words each, one puzzle per page, and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "presidents-day-word-search",
+      "slug": "presidents-day-word-search",
+      "title": "Presidents' Day Word Search: 70 Large Print Presidential Puzzles (Letterline Seasonal Word Search)",
+      "name": "Presidents' Day Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539043",
+      "asin": "B0HPYW9LNY",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Seasonal Word Search",
+      "publication_date": "2026-10-31",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HPYW9LNY",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/presidents-day-word-search/",
+      "image": "https://letterlinebooks.com/covers/presidents-day.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print word search puzzles for anyone who loves American history: the Founding Fathers, the Constitution, Mount Rushmore, presidential pets, and the traditions of the White House. 21 words each, answer keys for all 70 puzzles.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "manifest-wealth-word-search",
+      "slug": "manifest-wealth-word-search",
+      "title": "Manifest Wealth Word Search: 70 Large Print Abundance & Affirmation Puzzles (Letterline Mindset Word Search)",
+      "name": "Manifest Wealth Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539012",
+      "asin": "B0HN67KJJL",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Mindset Word Search",
+      "publication_date": "2026-10-15",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HN67KJJL",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/manifest-wealth-word-search/",
+      "image": "https://m.media-amazon.com/images/I/61Sh6vvJK0L._SL1293_.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print word search puzzles built around abundance, confidence, and positive affirmations, with 21 words each and complete answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "peaceful-mind-word-search",
+      "slug": "peaceful-mind-word-search",
+      "title": "Peaceful Mind Word Search: 70 Large Print Calm & Wellbeing Puzzles (Letterline Mindset Word Search)",
+      "name": "Peaceful Mind Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539050",
+      "asin": "B0HQQNBR3T",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Mindset Word Search",
+      "publication_date": "2026-11-06",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HQQNBR3T",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/peaceful-mind-word-search/",
+      "image": "https://letterlinebooks.com/covers/peaceful-mind.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print word search puzzles made for slowing down: deep breaths, quiet mornings, gentle yoga, and tea time. 21 words each, answer keys for all 70 puzzles.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "gratitude-word-search",
+      "slug": "gratitude-word-search",
+      "title": "Gratitude Word Search: 70 Large Print Gratitude & Joy Puzzles (Letterline Mindset Word Search)",
+      "name": "Gratitude Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539098",
+      "asin": "B0HTZ75V5H",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Mindset Word Search",
+      "publication_date": "2026-12-05",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HTZ75V5H",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/gratitude-word-search/",
+      "image": "https://letterlinebooks.com/covers/gratitude.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print word search puzzles about thank-you notes, grandparents, good neighbors, and small joys. 21 words each, answer keys for all 70 puzzles.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "in-the-warming-oven",
+      "slug": "in-the-warming-oven",
+      "title": "In the Warming Oven: A Cozy Fall Baking Coloring Book (Letterline Seasonal Coloring)",
+      "name": "In the Warming Oven",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539029",
+      "asin": "B0HNTVXVPF",
+      "page_count": 108,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults",
+      "series": "Letterline Seasonal Coloring",
+      "publication_date": "2026-10-21",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HNTVXVPF",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/in-the-warming-oven/",
+      "image": "https://m.media-amazon.com/images/I/71UpTl+pWcL._SL1293_.jpg",
+      "sample_images": [],
+      "description": "A coloring book with 50 original fall baking scenes, one design per page, printed single-sided, with a color test page.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "gingerbread-mans-christmas-run-picture-book",
+      "slug": "gingerbread-mans-christmas-run-picture-book",
+      "title": "The Gingerbread Man's Christmas Run: A Christmas Picture Book",
+      "name": "The Gingerbread Man's Christmas Run: A Christmas Picture Book",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539067",
+      "asin": "B0HS2P5WS5",
+      "page_count": 32,
+      "trim_size": "8.5 x 8.5 inches",
+      "age_range": "3 - 5 years",
+      "series": "The Gingerbread Man's Christmas Run",
+      "publication_date": "2026-11-17",
+      "price": {
+        "amount": "12.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HS2P5WS5",
+          "price": "12.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/gingerbread-mans-christmas-run-picture-book/",
+      "image": "https://letterlinebooks.com/kids/gingerbread-picture-book.jpg",
+      "sample_images": [],
+      "description": "A full-color Christmas picture book with 26 illustrated story pages and short read-aloud text.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "gingerbread-mans-christmas-run-activity-book",
+      "slug": "gingerbread-mans-christmas-run-activity-book",
+      "title": "The Gingerbread Man's Christmas Run: A Christmas Activity Book for Kids Ages 6–10",
+      "name": "The Gingerbread Man's Christmas Run: A Christmas Activity Book for Kids Ages 6-10",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539074",
+      "asin": "B0HS64QDLG",
+      "page_count": 120,
+      "trim_size": "8.5 x 11 inches",
+      "series": "The Gingerbread Man's Christmas Run",
+      "publication_date": "2026-11-18",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HS64QDLG",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/gingerbread-mans-christmas-run-activity-book/",
+      "image": "https://letterlinebooks.com/kids/gingerbread-activity-book.jpg",
+      "sample_images": [],
+      "description": "A story with mazes, word searches, riddles, logic puzzles, hidden pictures, dot-to-dots, and coloring pages, with answer keys in the back.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "ivf-clinical-cycle-tracker",
+      "slug": "ivf-clinical-cycle-tracker",
+      "title": "IVF Clinical Cycle Tracker | Fillable PDF & Excel/Google Sheet | Meds, Egg Retrieval, TWW, Insurance, Calendar | Letter + A4",
+      "name": "IVF Clinical Cycle Tracker",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Fillable PDF and editable spreadsheet (digital download)",
+      "page_count": 19,
+      "intended_reader": "People tracking an IVF treatment cycle",
+      "files": "Fillable US Letter PDF (8.5 x 11 in); fillable A4 PDF (210 x 297 mm); editable Excel workbook (opens in Google Sheets)",
+      "price": {
+        "amount": "8.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4629399057/ivf-clinical-cycle-tracker-fillable-pdf",
+          "price": "8.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/ivf-clinical-cycle-tracker/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4629399057.jpg",
+      "sample_images": [
+        "https://letterlinebooks.com/products/_img/ivf-preview-01-cover.jpg",
+        "https://letterlinebooks.com/products/_img/ivf-preview-02-cycle-overview.jpg",
+        "https://letterlinebooks.com/products/_img/ivf-preview-04-injection-log.jpg",
+        "https://letterlinebooks.com/products/_img/ivf-preview-13-pregnancy-tests.jpg"
+      ],
+      "description": "A 19-page fillable organizer that follows one IVF treatment cycle from the first medication order through retrieval, transfer, the two-week wait, and beta results, with a matching editable spreadsheet. A personal organizer only, not medical advice.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "holiday-word-search-bundle",
+      "slug": "holiday-word-search-bundle",
+      "title": "Holiday Word Search Bundle Printable PDF, 260 Large Print Puzzles in 4 Books for Adults and Seniors, Fall Thanksgiving Christmas Hanukkah",
+      "name": "Holiday Word Search Bundle",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDFs (digital download)",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 260,
+      "large_print": true,
+      "files": "4 PDF files, one per book, US Letter (8.5 x 11 in)",
+      "price": {
+        "amount": "16.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4592716357/holiday-word-search-bundle-printable-pdf",
+          "price": "16.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/holiday-word-search-bundle/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4592716357.jpg",
+      "sample_images": [],
+      "description": "Four large-print word search books in one download: October, November, December and Hanukkah, 260 puzzles in all. Personal use; organizations need a Commercial Use License.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "christmas-activity-book-for-adults",
+      "slug": "christmas-activity-book-for-adults",
+      "title": "Christmas Activity Book for Adults, 70 Large Print Puzzles, Word Search, Sudoku, Cryptograms, Mazes, Senior Activities, Printable PDF",
+      "name": "Christmas Activity Book for Adults",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF (digital download)",
+      "page_count": 89,
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "files": "One PDF for US Letter (8.5 x 11 in); one PDF for A4",
+      "price": {
+        "amount": "6.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4603668186/christmas-activity-book-for-adults-70",
+          "price": "6.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/christmas-activity-book-for-adults/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4603668186.jpg",
+      "sample_images": [],
+      "description": "An illustrated Christmas puzzle book with 70 large-print puzzles of 9 kinds, including word searches, sudoku, word scrambles, cryptograms, mazes, word ladders, logic puzzles, fill-ins and trivia, with answer keys. Personal and household use.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "christmas-activity-book-facility-license",
+      "slug": "christmas-activity-book-facility-license",
+      "title": "Christmas Activity Book Facility License, 70 Large Print Puzzles for Senior Centers, Care Homes, Activity Directors, Printable PDF",
+      "name": "Christmas Activity Book Facility License",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF with facility license (digital download)",
+      "page_count": 89,
+      "intended_reader": "Activity directors, senior centers, care homes, libraries, church groups, clubs, classrooms",
+      "puzzle_count": 70,
+      "large_print": true,
+      "files": "US Letter and A4 PDFs; Facility License certificate",
+      "price": {
+        "amount": "19.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4603648447/christmas-activity-book-facility-license",
+          "price": "19.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/christmas-activity-book-facility-license/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4603648447.jpg",
+      "sample_images": [],
+      "description": "The Letterline Christmas Activity Book with a license to print unlimited copies for one facility or organization.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "january-word-search-printable",
+      "slug": "january-word-search-printable",
+      "title": "January Word Search Printable PDF, 70 Large Print Winter & New Year Puzzles for Adults and Seniors, Instant Download",
+      "name": "January Word Search Printable",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF (digital download)",
+      "page_count": 110,
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "files": "1 PDF, US Letter (8.5 x 11 in), black and white",
+      "price": {
+        "amount": "5.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4595450657/january-word-search-printable-pdf-70",
+          "price": "5.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/january-word-search-printable/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4595450657.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print winter and New Year word search puzzles with 21 words each, one per page, with complete answer keys. Personal use.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "february-word-search-printable",
+      "slug": "february-word-search-printable",
+      "title": "February Word Search Printable, 70 Large Print Winter and Valentine's Day Puzzles with Answer Keys, Activity for Adults & Seniors PDF",
+      "name": "February Word Search Printable",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF (digital download)",
+      "page_count": 110,
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "files": "1 printable PDF, US Letter (8.5 x 11 in)",
+      "price": {
+        "amount": "5.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4608379009/february-word-search-printable-70-large",
+          "price": "5.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/february-word-search-printable/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4608379009.jpg",
+      "sample_images": [
+        "https://letterlinebooks.com/products/_img/february-sample-008.jpg"
+      ],
+      "description": "Seventy large-print winter, Valentine's Day, Presidents' Day and Groundhog Day word search puzzles with 21 words each, one per page, with answer keys for all 70 puzzles, a how-to-play page and a notes page.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "presidents-day-word-search-printable",
+      "slug": "presidents-day-word-search-printable",
+      "title": "Presidents' Day Word Search Printable, 70 Large Print Puzzles with Answer Keys, US Presidents Activity for Adults & Seniors PDF",
+      "name": "Presidents' Day Word Search Printable",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF (digital download)",
+      "page_count": 110,
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "files": "1 printable PDF, US Letter (8.5 x 11 in)",
+      "price": {
+        "amount": "5.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4608397892/presidents-day-word-search-printable-70",
+          "price": "5.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/presidents-day-word-search-printable/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4608397892.jpg",
+      "sample_images": [
+        "https://letterlinebooks.com/products/_img/presidents-day-sample-008.jpg"
+      ],
+      "description": "Seventy large-print word search puzzles about America's presidents, their homes, nicknames and history, with 21 words each, one per page, with answer keys for all 70 puzzles, a how-to-play page and a notes page.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "mini-word-search-booklets",
+      "slug": "mini-word-search-booklets",
+      "title": "Mini Word Search Booklets, Printable Stocking Stuffer, Fold and Go Puzzle, Kids and Large Print Seniors, Winter Holiday Activity, Set of 6",
+      "name": "Mini Word Search Booklets",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "Printable PDF (digital download)",
+      "page_count": 13,
+      "intended_reader": "Kids (3 easy booklets) and seniors and grown-ups (3 large-print booklets)",
+      "puzzle_count": 6,
+      "files": "1 PDF, US Letter (8.5 x 11 in); works on A4 with \"Fit to page\"",
+      "price": {
+        "amount": "3.50",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4608392322/mini-word-search-booklets-printable",
+          "price": "3.50",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/mini-word-search-booklets/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4608392322.jpg",
+      "sample_images": [],
+      "description": "Six fold-and-go winter and holiday mini word search booklets: 3 easy ones for kids and 3 large-print ones for seniors and grown-ups. Print one sheet, fold it twice, and you have a 4-page booklet.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "commercial-license-add-on-1000-units",
+      "slug": "commercial-license-add-on-1000-units",
+      "title": "Commercial License Add-On, Up to 1,000 Units | Holiday Word Search Bundle | Senior Centers, Schools, Group Use | No Resale",
+      "name": "Commercial License Add-On, Up to 1,000 Units",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "License only (no puzzle files)",
+      "intended_reader": "Senior centers, assisted living and memory care, schools, libraries, therapy practices, churches, camps and other organizations",
+      "price": {
+        "amount": "29.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4592710733/commercial-license-add-on-up-to-1000",
+          "price": "29.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/commercial-license-add-on-1000-units/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4592710733.jpg",
+      "sample_images": [],
+      "description": "A license only, with no puzzle files, to buy together with the Holiday Word Search Bundle. It lets an organization print and share the bundle's puzzles with up to 1,000 people. Resale is not permitted.",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "commercial-license-add-on-unlimited-units",
+      "slug": "commercial-license-add-on-unlimited-units",
+      "title": "Commercial License Add-On, Unlimited Units | Holiday Word Search Bundle | Senior Centers, Schools, Group Use | No Resale",
+      "name": "Commercial License Add-On, Unlimited Units",
+      "brand": "Letterline Books",
+      "type": "Product",
+      "format": "License only (no puzzle files)",
+      "intended_reader": "Senior centers, assisted living and memory care, schools, libraries, therapy practices, churches, camps and other organizations",
+      "price": {
+        "amount": "59.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Etsy",
+          "url": "https://www.etsy.com/listing/4592711935/commercial-license-add-on-unlimited",
+          "price": "59.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/commercial-license-add-on-unlimited-units/",
+      "image": "https://letterlinebooks.com/products/_img/etsy-4592711935.jpg",
+      "sample_images": [],
+      "description": "A license only, with no puzzle files, to buy together with the Holiday Word Search Bundle. It lets an organization print and share the bundle's puzzles with an unlimited number of people. Resale is not permitted.",
+      "last_verified": "2026-12-10"
+    }
+  ]
+}
