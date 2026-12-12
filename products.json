@@ -3,9 +3,9 @@
   "publisher": "AVR LLC",
   "site": "https://letterlinebooks.com/",
   "currency": "USD",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-12",
   "copyright": "© 2026 Letterline Books",
-  "product_count": 23,
+  "product_count": 24,
   "shops": [
     "https://www.etsy.com/shop/LetterlineBooks",
     "https://www.amazon.com/stores/Letterline-Books/author/B0HLR53R6V"
@@ -363,6 +363,41 @@
       "sample_images": [],
       "description": "Seventy large-print word search puzzles about thank-you notes, grandparents, good neighbors, and small joys. 21 words each, answer keys for all 70 puzzles.",
       "last_verified": "2026-12-10"
+    },
+    {
+      "id": "happy-birthday-word-search",
+      "slug": "happy-birthday-word-search",
+      "title": "Happy Birthday Word Search: 70 Large-Print Puzzles to Celebrate Another Year (Letterline Special Occasions Word Search)",
+      "name": "Happy Birthday Word Search",
+      "brand": "Letterline Books",
+      "type": "Book",
+      "format": "Paperback",
+      "isbn13": "9798953539104",
+      "asin": "B0HVVWW9R8",
+      "page_count": 110,
+      "trim_size": "8.5 x 11 inches",
+      "intended_reader": "Adults and seniors",
+      "puzzle_count": 70,
+      "large_print": true,
+      "series": "Letterline Special Occasions Word Search",
+      "publication_date": "2026-12-12",
+      "price": {
+        "amount": "9.99",
+        "currency": "USD"
+      },
+      "offers": [
+        {
+          "channel": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HVVWW9R8",
+          "price": "9.99",
+          "currency": "USD"
+        }
+      ],
+      "url": "https://letterlinebooks.com/products/happy-birthday-word-search/",
+      "image": "https://letterlinebooks.com/covers/happy-birthday.jpg",
+      "sample_images": [],
+      "description": "Seventy large-print birthday word search puzzles about the cake, opening presents, the perfect day, family gatherings and party games. 21 words each, answer keys for all 70 puzzles.",
+      "last_verified": "2026-12-12"
     },
     {
       "id": "in-the-warming-oven",
